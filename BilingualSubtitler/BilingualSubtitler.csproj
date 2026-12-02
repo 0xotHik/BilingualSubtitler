@@ -133,6 +133,16 @@
     <EmbeddedResource Remove="YandexTranslatorAPIKey.resx" />
   </ItemGroup>
   <ItemGroup>
+    <!--
+      Файлы переводов интерфейса читаются из сборки классом Loc (Localization.cs).
+      WithCulture="false" обязателен: без него MSBuild считает ".en" культурой, вырезает
+      её из имени ресурса и кладёт таблицы в сателлит en\...resources.dll, из-за чего
+      Loc не находит переводы в основной сборке (перевод интерфейса не работает).
+    -->
+    <EmbeddedResource Include="Localization\**\*.en.txt" WithCulture="false" />
+    <None Remove="Localization\**\*.en.txt" />
+  </ItemGroup>
+  <ItemGroup>
     <None Remove="Installer\InstallerScript-beta.iss" />
     <None Remove="Libs\libse — копия.dll" />
     <None Remove="Libs\NonInvasiveKeyboardHookLibrary.dll.net4-i-guess" />

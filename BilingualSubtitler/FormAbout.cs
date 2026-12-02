@@ -15,6 +15,7 @@ namespace BilingualSubtitler
         public FormAbout()
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
         }
 
         private void FormAbout_Load(object sender, EventArgs e)

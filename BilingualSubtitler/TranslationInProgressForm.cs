@@ -30,12 +30,14 @@ namespace BilingualSubtitler
         {
             form1 = parent_form as MainForm;
             InitializeComponent();
+            Loc.ApplyTo(this);
         }
 
         public TranslationInProgressForm(object parent_form, string[] _originalSubs)
         {
             form1 = parent_form as MainForm;
             InitializeComponent();
+            Loc.ApplyTo(this);
             originalSubs = _originalSubs;
         }
 

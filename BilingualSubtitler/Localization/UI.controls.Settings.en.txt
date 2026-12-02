@@ -1,0 +1,76 @@
+#kind=controls
+# Подписи окон настроек (SettingsForm, SettingsAndroidForm, SettingsAiRecognitionForm).
+# Текстовые поля не переводятся: в них значения, а не подписи.
+SettingsForm.buttonOk	Apply
+SettingsForm.buttonCancel	Cancel
+SettingsForm.linkLabelYandexAPIKeysList	Open the list of keys you already have
+SettingsForm.yandexTranslatorGroupBox	Yandex Translator key
+SettingsForm.yandexTranslatorBetaLabel	[Beta]
+SettingsForm.gotTheYandexTranslatorAPIKeyCheckBox	I have a key for the Yandex Translator API
+SettingsForm.#keyColumn	Keys
+SettingsForm.groupBox2	Program hotkeys
+SettingsForm.setExtendedHotkeysSetButton	⌨️  Set the author's \nextended\nhotkeys set...
+SettingsForm.button8	x Clear all
+SettingsForm.button7	- Remove the selected one
+SettingsForm.button1	+ Set a new one
+SettingsForm.button5	📖  Reset all program settings\n to their default values
+SettingsForm.filesCreatingOptionsGroupBox	Create files:
+SettingsForm.label4	with the file name ending:
+SettingsForm.CreateBilingualSubtitlesFileCheckBox	bilingual\nsubtitles
+SettingsForm.CreateOriginalSubtitlesFileCheckBox	original\nsubtitles
+SettingsForm.groupBox6	Video player settings
+SettingsForm.startVideoInSettedPlayerBetaWarningLabel	[Beta]
+SettingsForm.startVideoInSettedPlayerCheckBox	Play in the specified player when pressing "▶️ Play" \nin the main window:
+SettingsForm.setVideoPlayerbutton	🎥   Select \nthe executable file
+SettingsForm.label10	Video player process name:
+SettingsForm.label9	previous:
+SettingsForm.button4	⌨️  Set
+SettingsForm.label8	next:
+SettingsForm.button3	⌨️  Set
+SettingsForm.label7	Switching subtitles to:
+SettingsForm.button2	⌨️  Set
+SettingsForm.label6	Pause:
+SettingsForm.label5	Hotkeys in the video player:
+SettingsForm.processPriorityGroupBox	Bilingual Subtitler process priority
+SettingsForm.label38	Desired:
+SettingsForm.label37	Current:
+SettingsForm.checkUpdatesGroupBox	Program updates
+SettingsForm.linkLabel2	Project news channel
+SettingsForm.linkLabel1	Program releases page
+SettingsForm.lastAppVersionLabel	Could not get information about new versions :( \n(details — by clicking)
+SettingsForm.currentAppVersionLabel	Current version:
+SettingsForm.label39	Latest version:
+SettingsForm.checkUpdatesOnAppStartCheckBox	Check for updates when the program starts
+SettingsForm.label40	Current version:
+SettingsForm.groupBox12	Bilingual Subtitler main window
+SettingsForm.advancedModeRadioButton	Advanced mode
+SettingsForm.notAdvancedModeRadioButton	Simplified mode
+SettingsForm.downloadsDirectoryGroupBox	Path to the "Downloads" folder:
+SettingsForm.downloadsFolderPathSetButton	📁\nSelect\nthe folder
+SettingsForm.defaultFolderPathSetButton	📁\nSelect\nthe folder
+SettingsForm.button11	ℹ️ About the program
+SettingsForm.defaultDirectoryGroupBox	Path to the default folder for opening files:
+SettingsForm.fixDotOrCommaAsTheFisrtCharOfNewLIneCheckBox	When reading source subtitles — \nfix the markup error, \nwhen a comma, a dot, a question or \nan exclamation mark starts a new line
+SettingsForm.ReadAndWriteTitlesOfOriginIntoFinalFilesCheckBox	Read the names of the source subtitles streams from and into the resulting subtitles files
+SettingsForm.notifyAboutSuccessfullySavedSubtitlesFileCheckBox	Show a message about subtitles \nsuccessfully written to a file
+SettingsForm.openAndroidSubtitlesAppearanceSettingsButton	📱\nSubtitles \nsettings\nfor Android
+SettingsForm.button6	👂\nSubtitles recognition \nby AI
+SettingsForm.groupBox1	     Extend translated subtitles 
+SettingsForm.label2	ms
+SettingsForm.label1	Maximum length\nof the final subtitle:
+SettingsForm.checkBox1	Extend translated subtitles 
+SettingsAndroidForm.okButton	Apply
+SettingsAndroidForm.cancelButton	Cancel
+SettingsAndroidForm.checkBox1	Overwrite
+SettingsAndroidForm.label1	Ending of the name of the translated subtitles file(-s):
+SettingsAndroidForm.createSrtPackRadioButton	A single pack file\n with all streams
+SettingsAndroidForm.createSrtSeparateSteamsRadioButton	Separate files \nfor each stream
+SettingsAndroidForm.label2	with translated subtitles:
+SettingsAndroidForm.groupBox2	Create the file(-s)
+SettingsAndroidForm.button5	📖  Reset all Android settings\n to their default values
+SettingsAiRecognitionForm.okButton	Apply
+SettingsAiRecognitionForm.cancelButton	Cancel
+SettingsAiRecognitionForm.label1	Path to mkvToolNix
+SettingsAiRecognitionForm.label2	Path to Faster Whisper XXL
+SettingsAiRecognitionForm.label3	Path for the temporary file
+SettingsForm.interfaceLanguageLabel	Interface language:

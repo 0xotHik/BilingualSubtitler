@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -16,6 +16,10 @@ namespace BilingualSubtitler
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+
+            // Язык интерфейса и переводы (Localization\*.en.txt)
+            Loc.InitializeFromSettings();
+
             var mainForm = new MainForm();
             Application.Run(mainForm);
         }

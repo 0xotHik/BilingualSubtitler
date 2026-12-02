@@ -21,6 +21,7 @@ namespace BilingualSubtitler
         public FileToUseFromZipForm(List<string> filesNames)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             buttons = new List<Button> {buttonOk, buttonCancel};
 

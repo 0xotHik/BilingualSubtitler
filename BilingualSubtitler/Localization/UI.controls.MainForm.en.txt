@@ -1,0 +1,130 @@
+#kind=controls
+# Подписи MainForm (ключ = MainForm.<имя поля из MainForm.Designer.cs>).
+MainForm.settingsButton	⚙️\nProgram settings
+MainForm.techLabel1	More — the "Not as admin" panel
+MainForm.groupBox3	🗋💬 Creating subtitle files needed for viewing
+MainForm.fifthRussianSubtitlesGroupBox	5th translated subtitles stream
+MainForm.fifthRussianSubtitlesExportAsDocxGroupBox	Save subtitles to a file
+MainForm.fifthRussianSubtitlesExportAsSrtButton	as 💬.srt
+MainForm.fifthRussianSubtitlesExportAsDocxIntoDownloadsButton	to 📥 — .docx
+MainForm.fifthRussianSubtitlesExportAsDocxButton	🖴\nSave\nas .docx
+MainForm.groupBox14	Color:
+MainForm.fifthRussianSubtitlesOpenOrCloseGroupBox	Open subtitles
+MainForm.fifthRussianSubtitlesOpenFromClipboardButton	From 📋
+MainForm.fifthRussianSubtitlesOpenFromDownloadsButton	file from 📥
+MainForm.fifthRussianSubtitlesOpenOrCloseButton	📁 \nOpen \nfrom a file
+MainForm.label15	Color
+MainForm.fourthRussianSubtitlesGroupBox	4th translated subtitles stream
+MainForm.fourthRussianSubtitlesExportAsDocxGroupBox	Save subtitles to a file
+MainForm.fourthRussianSubtitlesExportAsSrtButton	as 💬.srt
+MainForm.fourthRussianSubtitlesExportAsDocxIntoDownloadsButton	to 📥 — .docx
+MainForm.fourthRussianSubtitlesExportAsDocxButton	🖴\nSave\nas .docx
+MainForm.groupBox8	Color:
+MainForm.fourthRussianSubtitlesOpenOrCloseGroupBox	Open subtitles
+MainForm.fourthRussianSubtitlesOpenFromClipboardButton	From 📋
+MainForm.fourthRussianSubtitlesOpenFromDownloadsButton	file from 📥
+MainForm.fourthRussianSubtitlesOpenOrCloseButton	📁 \nOpen \nfrom a file
+MainForm.label12	Color
+MainForm.primarySubtitlesGroupBox	Original subtitles
+MainForm.primarySubtitlesExportAsDocxGroupBox	Save subtitles to a file
+MainForm.primarySubtitlesExportAsSrtButton	as 💬.srt
+MainForm.primarySubtitlesExportAsDocxIntoDownloadsButton	to 📥 — .docx
+MainForm.primarySubtitlesExportAsDocxButton	🖴\nSave\nas .docx
+MainForm.openOrClosePrimarySubtitlesGroupBox	Open subtitles
+MainForm.originalSubtitlesOpenFromClipboardButton	From 📋
+MainForm.openPrimarySubtitlesFromDownloadsButton	file from 📥
+MainForm.primarySubtitlesOpenOrCloseButton	📁 \nOpen \nfrom a file
+MainForm.label2	Color
+MainForm.firstRussianSubtitlesGroupBox	1st translated subtitles stream
+MainForm.firstRussianSubtitlesExportAsDocxGroupBox	Save subtitles to a file
+MainForm.firstRussianSubtitlesExportAsSrtButton	as 💬.srt
+MainForm.firstRussianSubtitlesExportAsDocxIntoDownloadsButton	to 📥 — .docx
+MainForm.firstRussianSubtitlesExportAsDocxButton	🖴\nSave\nas .docx
+MainForm.firstRussianSubtitlesColorGroupBox	Color:
+MainForm.openOrCloseFirstRussianSubtitlesGroupBox	Open subtitles
+MainForm.firstRussianSubtitlesOpenFromClipboardButton	From 📋
+MainForm.firstRussianSubtitlesOpenFromDownloadsButton	file from 📥
+MainForm.firstRussianSubtitlesOpenOrCloseButton	📁 \nOpen \nfrom a file
+MainForm.label3	Color
+MainForm.showSecondRussianSubtitlesButton	+ 2nd translated subtitles stream
+MainForm.secondRussianSubtitlesGroupBox	2nd translated subtitles stream
+MainForm.secondRussianSubtitlesExportAsDocxGroupBox	Save subtitles to a file
+MainForm.secondRussianSubtitlesExportAsSrtButton	as 💬.srt
+MainForm.secondRussianSubtitlesExportAsDocxIntoDownloadsButton	to 📥 — .docx
+MainForm.secondRussianSubtitlesExportAsDocxButton	🖴\nSave\nas .docx
+MainForm.secondRussianSubtitlesColorGroupBox	Color:
+MainForm.openOrCloseSecondRussianSubtitlesGroupBox	Open subtitles
+MainForm.secondRussianSubtitlesOpenFromClipboardButton	From 📋
+MainForm.secondRussianSubtitlesOpenFromDownloadsButton	file from 📥
+MainForm.secondRussianSubtitlesOpenOrCloseButton	📁 \nOpen \nfrom a file
+MainForm.label5	Color
+MainForm.showThirdRussianSubtitlesButton	+ 3rd translated subtitles stream
+MainForm.thirdRussianSubtitlesGroupBox	3rd translated subtitles stream
+MainForm.thirdRussianSubtitlesExportAsDocxGroupBox	Save subtitles to a file
+MainForm.thirdRussianSubtitlesExportAsSrtButton	as 💬.srt
+MainForm.thirdRussianSubtitlesExportAsDocxIntoDownloadsButton	to 📥 — .docx
+MainForm.thirdRussianSubtitlesExportAsDocxButton	🖴\nSave\nas .docx
+MainForm.thirdRussianSubtitlesColorGroupBox	Color:
+MainForm.thirdRussianSubtitlesOpenOrCloseGroupBox	Open subtitles
+MainForm.thirdRussianSubtitlesOpenFromClipboardButton	From 📋
+MainForm.thirdRussianSubtitlesOpenFromDownloadsButton	file from 📥
+MainForm.thirdRussianSubtitlesOpenOrCloseButton	📁 \nOpen \nfrom a file
+MainForm.label7	Color
+MainForm.checkBox1	Attach
+MainForm.additionalOpenExportSubtitlesButtonsLabel	Extra \nkeys for \nsubtitles \nto open / \nto save
+MainForm.additionalOpenExportSubtitlesButtonsGroupBox	subtitles:
+MainForm.label45	• "from / to 📥" — \nopen from /\nsave to the\nfolder \n"Downloads"\n• "from 📋" —\nopen from\nthe \nclipboard
+MainForm.docXTranslationGroupBox	Translate .docx
+MainForm.googleTranslatorLinkLabel	• Google \nTranslator →
+MainForm.YandexTranslateLinkLabel	• Yandex \nTranslator →
+MainForm.groupBox4	🗃️ Resulting files
+MainForm.label9	used for viewing,\nto set its path
+MainForm.bilingualSubtitlesFileNameEndingTitleLabel	bilingual subtitles file:
+MainForm.originalSubtitlesFileNameEndingTitleLabel	original subtitles file:
+MainForm.selectVideoFileToGetPathForSubtitlesButton	🎞️ Select the video file
+MainForm.label4	🖴  Path of the resulting subtitles files / path to the video file (beginning):
+MainForm.openBilignualSubtitlesGroupBox	🈔     Open subtitles, 
+MainForm.openStylesFromBilingualSubtitlerButton	🎨\nImport styles\n
+MainForm.label46	previously created in Bilingual Subtitler
+MainForm.openBilingualSubtitlerButton	📁 \nOpen the file
+MainForm.openPrimarySubtitlesFromDefaultFolderButton	Original
+MainForm.translateToFirstRussianSubtitlesGroupBox	Into 1st translated
+MainForm.firstRussianSubtitlesTranslateToSubtitlesButton	Translate\n
+MainForm.firstRussianSubtitlesTranslateWordByWordToButton	Word-\nby-\nword
+MainForm.translateToSecondRussianSubtitlesGroupBox	Into 2nd translated
+MainForm.secondRussianSubtitlesTranslateWordByWordToButton	Word-\nby-\nword
+MainForm.secondRussianSubtitlesTranslateToSubtitlesButton	Translate
+MainForm.translateToThirdRussianSubtitlesGroupBox	Into 3rd translated
+MainForm.thirdRussianSubtitlesTranslateWordByWordToButton	Word-\nby-\nword
+MainForm.thirdRussianSubtitlesTranslateToButton	Translate
+MainForm.redefineSubtitlesAppearanceSettingsCheckBox	Override the subtitles appearance settings \n(including reading them from a Bilingual Subtitler subtitles file)
+MainForm.button1	ℹ️\n\nHelp
+MainForm.groupBox6	📼 Video player control
+MainForm.label1	🎥 Current video:
+MainForm.translateToRussianSubtitlesGroupBox	Translate the original subtitles through the Yandex Translator API into the needed subtitles stream
+MainForm.openSubtitlesFromDefaultFolderGroupBox	🗄️ Open subtitles from the folder set as the default folder for opening files
+MainForm.groupBox10	Translated, stream
+MainForm.showSubtitlesButton	👁️      Show loaded\nsubtitles
+MainForm.openSubtitlesIn1251GroupBox	📁 Open subtitles in encoding "1251: Cyrillic (Windows)"
+MainForm.groupBox9	Translated, stream
+MainForm.openPrimarySubtitlesIn1251Button	Original
+MainForm.removePostfixGroupBox	🧹 Remove from the "path of the resulting subtitles files" the name ending set for the subtitles file:
+MainForm.button7	q    Original
+MainForm.button8	f    Bilingual
+MainForm.groupBox2	Video file for viewing
+MainForm.additionalSelectVideoFileToGetPathForSubtitlesButton	📁 Select (to set / reset the path)
+MainForm.groupBox1	Video file extension
+MainForm.label10	at the set path \n(beginning part, shown in the "🗃️ Resulting files" block, +                                   )
+MainForm.playVideoButton	▶️ Play
+MainForm.minimizeToTrayButton	-    Minimize\n↓    to tray
+MainForm.mxPlayerGoupBox	📱Create a subtitles file for viewing on Android
+MainForm.techLabel2	Changed programmatically
+MainForm.label20	original subtitles file:
+MainForm.openAndroidSubtitlesAppearanceSettingsButton	⚙️\nSubtitles \nsettings\nfor Android
+MainForm.label18	[Beta]
+MainForm.label17	Beginning of the path, \nshown in the \n"🗃️ Resulting files" block,
+MainForm.androidSrtPackOrSeparateStreamsFileEndingTitleLabel	translated subtitles file:
+MainForm.createAndroidSubtitesButton	💾 \nCreate subtitles files for Android
+MainForm.primarySubtitlesColorGroupBox	Color
+MainForm.createOriginalAndBilingualSubtitlesFilesButton	💾\nCreate\nsubtitles
+MainForm.button2	👂\nSubtitles \nvia AI — \nfrom .mkv

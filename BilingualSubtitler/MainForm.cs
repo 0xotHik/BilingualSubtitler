@@ -1,4 +1,4 @@
-﻿using Aspose.Zip;
+using Aspose.Zip;
 using Aspose.Zip.Rar;
 using Gma.System.MouseKeyHook;
 using Nikse.SubtitleEdit.Core.Common;
@@ -178,6 +178,9 @@ namespace BilingualSubtitler
         {
             InitializeComponent();
 
+            // Подписи MainForm переводятся согласно выбранному языку интерфейса
+            Loc.ApplyTo(this);
+
             if (Properties.Settings.Default.StartMinimized)
                 this.WindowState = FormWindowState.Minimized;
 
@@ -190,25 +193,25 @@ namespace BilingualSubtitler
             (VideoState.Playing, SubtitlesState.Original);
             //
             m_videoPlayingWithOriginalSubtitlesComboBoxItem = new ComboboxItem
-            { Text = "воспроизводится & с оригинальными субтитрами", Value = m_videoPlayingWithOriginalSubtitlesState };
+            { Text = Loc.Text("воспроизводится & с оригинальными субтитрами", "playing & with original subtitles"), Value = m_videoPlayingWithOriginalSubtitlesState };
             // воспроизводится с двуязычными субтитрами
             m_videoPlayingWithBilingualSubtitlesState = new Tuple<VideoState, SubtitlesState>
                 (VideoState.Playing, SubtitlesState.Bilingual);
             //
             m_videoPlayingWithBilingualSubtitlesComboBoxItem = new ComboboxItem
-            { Text = "воспроизводится & с двуязычными субтитрами", Value = m_videoPlayingWithBilingualSubtitlesState };
+            { Text = Loc.Text("воспроизводится & с двуязычными субтитрами", "playing & with bilingual subtitles"), Value = m_videoPlayingWithBilingualSubtitlesState };
             // на паузе с оригинальными субтитрами
             m_videoPausedWithOriginalSubtitlesState = new Tuple<VideoState, SubtitlesState>
                 (VideoState.Paused, SubtitlesState.Original);
             //
             m_videoPausedWithOriginalSubtitlesComboBoxItem = new ComboboxItem
-            { Text = "на паузе & с оригинальными субтитрами", Value = m_videoPausedWithOriginalSubtitlesState };
+            { Text = Loc.Text("на паузе & с оригинальными субтитрами", "paused & with original subtitles"), Value = m_videoPausedWithOriginalSubtitlesState };
             // на паузе с двуязычными субтитрами
             m_videoPausedWithBilingualSubtitlesState =
                 new Tuple<VideoState, SubtitlesState>(VideoState.Paused, SubtitlesState.Bilingual);
             //
             m_videoPausedWithBilingualSubtitlesComboBoxItem = new ComboboxItem
-            { Text = "на паузе & с двуязычными субтитрами", Value = m_videoPausedWithBilingualSubtitlesState };
+            { Text = Loc.Text("на паузе & с двуязычными субтитрами", "paused & with bilingual subtitles"), Value = m_videoPausedWithBilingualSubtitlesState };
 
             // Графика
             m_initialFormWidth = Width;

@@ -33,6 +33,7 @@ namespace BilingualSubtitler
         public ShowSubtitlesForm(Dictionary<SubtitlesType, SubtitlesAndInfo> subtitlesAndInfos)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             m_subtitlesAndInfos = subtitlesAndInfos;
 

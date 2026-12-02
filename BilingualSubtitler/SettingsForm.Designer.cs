@@ -1,4 +1,4 @@
-﻿namespace BilingualSubtitler
+namespace BilingualSubtitler
 {
     partial class SettingsForm
     {
@@ -82,6 +82,8 @@
             checkUpdatesOnAppStartCheckBox = new System.Windows.Forms.CheckBox();
             label40 = new System.Windows.Forms.Label();
             groupBox12 = new System.Windows.Forms.GroupBox();
+            interfaceLanguageComboBox = new System.Windows.Forms.ComboBox();
+            interfaceLanguageLabel = new System.Windows.Forms.Label();
             advancedModeRadioButton = new System.Windows.Forms.RadioButton();
             notAdvancedModeRadioButton = new System.Windows.Forms.RadioButton();
             downloadsDirectoryGroupBox = new System.Windows.Forms.GroupBox();
@@ -745,6 +747,8 @@
             // 
             // groupBox12
             // 
+            groupBox12.Controls.Add(interfaceLanguageComboBox);
+            groupBox12.Controls.Add(interfaceLanguageLabel);
             groupBox12.Controls.Add(advancedModeRadioButton);
             groupBox12.Controls.Add(notAdvancedModeRadioButton);
             groupBox12.Location = new System.Drawing.Point(13, 14);
@@ -755,6 +759,27 @@
             groupBox12.TabIndex = 82;
             groupBox12.TabStop = false;
             groupBox12.Text = "Главное окно Bilingual Subtitler";
+            // 
+            // interfaceLanguageComboBox
+            // 
+            interfaceLanguageComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            interfaceLanguageComboBox.FormattingEnabled = true;
+            interfaceLanguageComboBox.Location = new System.Drawing.Point(170, 42);
+            interfaceLanguageComboBox.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            interfaceLanguageComboBox.Name = "interfaceLanguageComboBox";
+            interfaceLanguageComboBox.Size = new System.Drawing.Size(175, 23);
+            interfaceLanguageComboBox.TabIndex = 133;
+            interfaceLanguageComboBox.SelectedIndexChanged += interfaceLanguageComboBox_SelectedIndexChanged;
+            // 
+            // interfaceLanguageLabel
+            // 
+            interfaceLanguageLabel.AutoSize = true;
+            interfaceLanguageLabel.Location = new System.Drawing.Point(170, 21);
+            interfaceLanguageLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            interfaceLanguageLabel.Name = "interfaceLanguageLabel";
+            interfaceLanguageLabel.Size = new System.Drawing.Size(112, 15);
+            interfaceLanguageLabel.TabIndex = 134;
+            interfaceLanguageLabel.Text = "Язык интерфейса:";
             // 
             // advancedModeRadioButton
             // 
@@ -1125,6 +1150,8 @@
         private System.Windows.Forms.GroupBox groupBox12;
         private System.Windows.Forms.RadioButton advancedModeRadioButton;
         private System.Windows.Forms.RadioButton notAdvancedModeRadioButton;
+        private System.Windows.Forms.ComboBox interfaceLanguageComboBox;
+        private System.Windows.Forms.Label interfaceLanguageLabel;
         private System.Windows.Forms.GroupBox downloadsDirectoryGroupBox;
         private System.Windows.Forms.Label label42;
         private System.Windows.Forms.RichTextBox defaultFolderPathRichTextBox;

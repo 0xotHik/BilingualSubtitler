@@ -20,6 +20,7 @@ namespace BilingualSubtitler
             bool showOpenTranslatorButton = false)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             openTranslatorButton.Visible = showOpenTranslatorButton;
 

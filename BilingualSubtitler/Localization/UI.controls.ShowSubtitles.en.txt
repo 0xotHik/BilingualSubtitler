@@ -1,0 +1,24 @@
+#kind=controls
+# Подписи окна ShowSubtitlesForm.
+ShowSubtitlesForm.showSubtitlesOnlyFirstWordsCheckBox	Show only the 
+ShowSubtitlesForm.label1	first words of a subtitle
+ShowSubtitlesForm.label2	Subtitles:
+ShowSubtitlesForm.label3	Original
+ShowSubtitlesForm.label4	1st translated
+ShowSubtitlesForm.label5	2nd translated
+ShowSubtitlesForm.label6	3rd translated
+ShowSubtitlesForm.label7	5th translated
+ShowSubtitlesForm.label8	4th translated
+ShowSubtitlesForm.label9	Change timing:
+ShowSubtitlesForm.label10	Timing change step:
+ShowSubtitlesForm.label11	milliseconds
+ShowSubtitlesForm.label12	Change timing:
+ShowSubtitlesForm.label13	Change timing:
+ShowSubtitlesForm.label14	Change timing:
+ShowSubtitlesForm.label15	Change timing:
+ShowSubtitlesForm.label16	Change timing:
+ShowSubtitlesForm.button1	🗌 Restore the default change step value
+ShowSubtitlesForm.label17	Zoom
+ShowSubtitlesForm.label19	(Mouse wheel 🖱️)
+ShowSubtitlesForm.label20	Time scale
+ShowSubtitlesForm.label18	(Ctrl + mouse wheel 🖱️)

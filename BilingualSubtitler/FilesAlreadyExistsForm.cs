@@ -19,6 +19,7 @@ namespace BilingualSubtitler
         public FilesAlreadyExistsForm(string originalFileName, string bilingualSubtitlesSavedFileName = null)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             RewriteExistingFiles = false;
 
@@ -74,6 +75,7 @@ namespace BilingualSubtitler
         public FilesAlreadyExistsForm([NotNull] List<string> fileNames)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             RewriteExistingFiles = false;
 

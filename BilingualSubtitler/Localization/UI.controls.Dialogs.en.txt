@@ -1,0 +1,50 @@
+#kind=controls
+# Подписи вспомогательных окон и панелей.
+AppIsRunningInAdministrativeModePanelControl.label11	Bilingual Subtitler video player control via hotkeys should be available
+AppIsRunningInAdministrativeModePanelControl.label10	as an administrator
+AppIsRunningInAdministrativeModePanelControl.label9	The program is running
+AppModeWasChangedToAdvancedForm.button1	Yes, set
+AppModeWasChangedToAdvancedForm.label3	And for the next stream, with subtitles already translated by hand — an underline at the bottom, to tell them apart better.\nSet such a style? If yes — for the translated subtitles stream №:
+AppModeWasChangedToAdvancedForm.label4	For a subtitles stream with machine translation I recommend the Consolas font, 2 sizes smaller than usual.\nSet such a style? If yes — for the translated subtitles stream №:\n
+AppModeWasChangedToAdvancedForm.label2	Also — show streams 2 and 3 of translated subtitles in the main window, if they are not shown
+AppNotRunningAsAdministratorPanelControl.label12	Bilingual Subtitler video player control via hotkeys may be unavailable
+AppNotRunningAsAdministratorPanelControl.label13	not as an administrator
+AppNotRunningAsAdministratorPanelControl.label14	The program is running
+CreateAiSubtitlesForm.primarySubtitlesOpenOrCloseButton	📁 \nOpen \nfrom a file
+FilesAlreadyExistsForm.yesButton	Yes
+FilesAlreadyExistsForm.noButton	Cancel
+FilesAlreadyExistsForm.rewriteLabel	Overwrite?
+FilesAlreadyExistsForm.__Text	Warning!
+FileToUseFromZipForm.labelTrackToOpen	Please specify which subtitles should be used
+FileToUseFromZipForm.#ID	File names in the archive
+FileToUseFromZipForm.#Extentions	Extensions
+FileToUseFromZipForm.buttonOk	Use
+FileToUseFromZipForm.buttonCancel	Cancel
+FileToUseFromZipForm.__Text	Select the subtitles file
+FormAbout.labelVersion	Version
+FormAbout.label3	The program's author is Evgeny 0xotHik Pomelov
+FormAbout.linkLabel0xothiksHut	Visit the author's website
+FormAbout.linkLabel1	Program website:\nusage guide, \nlist of libraries used, \nhow the program works
+FormAbout.linkLabel2	Project news channel
+HotkeySettingForm.labelInfo	Modifier keys are not supported for this hotkey at the moment\nIf you need them — please write to the program's author
+HotkeySettingForm.clearButton	Another\n(clear the current assignment)
+HotkeySettingForm.__Text	Setting a key
+HotkeysToAuthorsExtendedDefaultsForm.labelInfo	Author's extended key layout:\n\n
+HotkeysToAuthorsExtendedDefaultsForm.clearButton	Cancel
+HotkeysToAuthorsExtendedDefaultsForm.label2	- Space, Num0, Decimal (.), Add (+), Substract (-), Divide (/), Up (↑), Down (↓), Left (←), Right (→), Return (Enter), F3
+HotkeysToAuthorsExtendedDefaultsForm.linkLabel1	on the website →
+HotkeysToAuthorsExtendedDefaultsForm.__Text	Author's extended key layout
+SaveFileReportSuccessAskToOpenInDefaultAppForm.label1	The subtitles were saved to the file:
+SaveFileReportSuccessAskToOpenInDefaultAppForm.openFileInDefaultAppButton	🖥️ Open the file in the default program
+SaveFileReportSuccessAskToOpenInDefaultAppForm.openTranslatorButton	🌐 Open the Yandex Translator page
+SubtitlesSavedSuccessfullyForm.__Text	Success
+TrackToExtractFromMKVForm.labelTrackToOpen	Please specify which subtitles should be used
+TrackToExtractFromMKVForm.#ID	Track ID
+TrackToExtractFromMKVForm.#Language	Subtitles language
+TrackToExtractFromMKVForm.#TrackName	Track name
+TrackToExtractFromMKVForm.buttonOk	Use
+TrackToExtractFromMKVForm.buttonCancel	Cancel
+TranslationInProgressForm.labelCurrentColor	Current color of secondary subtitles
+TranslationInProgressForm.buttonBackToMainForm	Back to the main window
+TranslationInProgressForm.buttonColorDialog	Choose color
+TranslationInProgressForm.button1	Translate

@@ -1,0 +1,257 @@
+#kind=texts
+# Русские тексты интерфейса -> английский перевод.
+# Ключ — текст таким, каким он появляется в программе (\n — перевод строки, \t — табуляция).
+# Используется и как словарь для файлов UI.*.en.txt, и во время работы программы.
+
+AppIsRunningInAdministrativeModePanelControl / AppNotRunningAsAdministratorPanelControl
+Контроль видеоплеера через горячие клавиши Bilingual Subtitler должен быть доступен	Bilingual Subtitler hotkeys control of the video player should be available
+Контроль видеоплеера через горячие клавиши Bilingual Subtitler может быть недоступен	Bilingual Subtitler hotkeys control of the video player may be unavailable
+Программа запущена	The program is running
+от имени администратора	as an administrator
+не от имени администратора	not as an administrator
+
+AppModeWasChangedToAdvancedForm
+Да, установить	Yes, set
+А для следующего за ним потока, с уже вручную переведенными субтитрами — подчеркивание снизу, для лучшего их различения.\nУстановить такой стиль? Если да — для потока переведенных субтитров №:	And for the next stream, with subtitles already translated by hand — an underline at the bottom, to tell them apart better.\nSet this style? If yes — for the translated subtitles stream №:
+Для субтитров машинного перевода рекомендую использовать шрифт Consolas и размер на 2 меньше, чем у оригинальных субтитров.\nУстановить такой стиль? Если да — для потока переведенных субтитров №:\n	For machine-translated subtitles I recommend the Consolas font, 2 sizes smaller than the original ones.\nSet this style? If yes — for the translated subtitles stream №:
+Для субтитров машинного перевода рекомендую использовать шрифт Consolas и размер на 2 меньше, чем у оригинальных субтитров.\nУстановить такой стиль? Если да — для потока переведенных субтитров №:	For machine-translated subtitles I recommend the Consolas font, 2 sizes smaller than the original ones.\nSet this style? If yes — for the translated subtitles stream №:
+А для следующего за ним потока, с уже вручную переведенными субтитрами — подчеркивание снизу, для лучшего их различения.\nУстановить такой стиль? Если да — для потока переведенных субтитров №:	And for the next stream, with subtitles already translated by hand — an underline at the bottom, to tell them apart better.\nSet this style? If yes — for the translated subtitles stream №:
+Нет, не интересно	No, not interesting
+Нет, не интересно.\nМне и так хорошо	No, not interesting.\nI am fine as I am
+А для следующего за ним потока, с уже вручную переведенными субтитрами — подчеркивание снизу, для лучшего их различения	And for the next stream, with subtitles already translated by hand — an underline at the bottom, to tell them apart better
+Распознавание субтитров с помощью ИИ	Subtitles recognition using AI
+Распознавание субтитров с помощью ИИ пока доступно только в расширенном режиме программы	Subtitles recognition using AI is only available in the advanced mode of the program
+Распознавание субтитров с помощью ИИ	Subtitles recognition using AI
+Автоматическое создание субтитров для видеофайлов (вместо использования уже существующих субтитров)	Creating subtitles for video files automatically (instead of using existing subtitles)
+Автоматическое создание субтитров для видеофайлов	Creating subtitles for video files automatically
+Расширенный режим программы включает в себя:\n\n1) 5 потоков переведенных субтитров вместо 1\n2) 	The advanced mode of the program includes:\n\n1) 5 translated subtitles streams instead of 1\n2)	
+Продвинутый режим	Advanced mode
+Продвинутый режим программы	Advanced mode of the program
+Да, перейти на продвинутый режим	Yes, switch to the advanced mode
+Нет, остаться на обычном режиме	No, stay on the regular mode
+Да, перейти	Yes, switch
+Нет, остаться	No, stay
+
+FilesAlreadyExistsForm / FileToUseFromZipForm / TrackToExtractFromMKVForm
+Перезаписать?	Overwrite?
+Внимание!	Warning!
+Имена файлов в архиве	File names in the archive
+Расширения	Extensions
+Использовать	Use
+Отмена	Cancel
+Да	Yes
+Пожалуйста, укажите, какие из субтитров следует использовать	Please specify which subtitles should be used
+Выберите файл субтитров	Select a subtitles file
+ID трека	Track ID
+Язык субтитров	Subtitles language
+Название трека	Track name
+
+FormAbout
+Версия	Version
+Автор программы — Евгений 0xotHik Помелов	Program author — Evgeny 0xotHik Pomelov
+Посетить сайт автора	Visit the author's site
+Сайт программы:\nинструкция по применению, \nсписок использованных библиотек, \nописание работы программы	Program website:\nuser guide, \nlist of used libraries, \nhow the program works
+Канал новостей проекта	Project news channel
+
+HotkeySettingForm
+На данный момент для данной горячей клавиши не поддерживаются клавиши-модификаторы\nЕсли у вас есть в этом потребность — пожалуйста, напишите автору программы	Modifier keys are not supported for this hotkey at the moment\nIf you need them — please, write to the program author
+Установка клавиши	Key setting
+Другая\n(очистить текущее значение)	Another\n(clear the current value)
+Другая\n(очистить текущее значение)	Another\n(clear the current value)
+
+HotkeysToAuthorsExtendedDefaultsForm
+Авторская расширенная раскладка	Author's extended keyboard layout
+на сайте →	on the website →
+
+SaveFileReportSuccessAskToOpenInDefaultAppForm
+Субтитры были сохранены в файл:	Subtitles were saved to the file:
+🖥️ Открыть файл в программе по умолчанию	🖥️ Open the file in the default program
+🌐 Открыть страницу Яндекс.Переводчика	🌐 Open the Yandex Translator page
+
+SettingsAndroidForm
+Применить	Apply
+Перезаписывать	Overwrite
+Общий файла пака\n со всеми потоками	A single pack file\n with all streams
+Отдельные файлы \nдля кажого потока	Separate files \nfor each stream
+с переводом субтитров:	with translated subtitles:
+Создавать файл(-ы)	Create file(-s)
+📖  Сбросить все настройки для Android\n к значениям по умолчанию	📖  Reset all settings for Android\n to default values
+Переведенные субтитры для Android	Translated subtitles for Android
+
+SettingsAiRecognitionForm
+Путь до mkvToolNix	Path to mkvToolNix
+Путь до Faster Whisper XXL	Path to Faster Whisper XXL
+Путь до файла субтитров	Path to the subtitles file
+Настройки распознавания субтитров с помощью ИИ	Subtitles recognition settings using AI
+Распознавание субтитров с помощью ИИ	Subtitles recognition using AI
+
+SettingsForm
+Открыть список уже полученных вами ключей	Open the list of keys you have already received
+Ключ Яндекс.Переводчика	Yandex Translator key
+[Бета]	[Beta]
+У меня есть ключ для API Яндекс.Переводчика	I have a key for the Yandex Translator API
+Клавиши	Keys
+Горячие клавиши программы	Program hotkeys
+x Очистить все	x Clear all
+- Убрать выбранную	- Remove the selected one
++ Задать новую	+ Set a new one
+📖  Сбросить все настройки программы\n к значениям по умолчанию	📖  Reset all program settings\n to default values
+Создавать файлы:	Create files:
+двуязычных субтитров	bilingual subtitles
+оригинальных субтитров	original subtitles
+Воспроизведение видео в программе	Playing video in the program
+[Бета]	[Beta]
+🎥   Выбрать \nисполняемый файл	🎥   Select \nthe executable file
+Название процесса видеоплеера:	Video player process name:
+предыдущие:	previous:
+⌨️  Задать	⌨️  Set
+следующие:	next:
+Следующая субтитровая строка:	Next subtitles line:
+Предыдущая субтитровая строка:	Previous subtitles line:
+Приоритет процесса Bilingual Subtitler	Bilingual Subtitler process priority
+Реального времени	Real-time
+Желаемый:	Desired:
+Текущий:	Current:
+Обновления программы	Program updates
+Страница релизов программы	Program releases page
+Не удалось получить информацию о новых версиях :( \n(Подробности — по клику)	Failed to get information about new versions :( \n(details — by clicking)
+Текущая версия:	Current version:
+Последняя версия:	Latest version:
+Проверять обновления при запуске программы	Check for updates when the program starts
+Главное окно Bilingual Subtitler	Bilingual Subtitler main window
+Расширенный режим	Advanced mode
+Облегченный режим	Simplified mode
+Путь к папке "Загрузки":	Path to the "Downloads" folder:
+📁\nВыбрать\nпапку	📁\nSelect\nthe folder
+ℹ️ О программе	ℹ️ About the program
+Путь к папке для открытия файлов по умолчанию:	Path to the folder for opening files by default:
+Исправлять перенос строки перед точкой или запятой \n(если он есть в исходных субтитрах)	Fix a line break before a dot or a comma \n(if it is there in the source subtitles)
+Считывать из и записывать в итоговые файлы субтитров названия потоков субтитров-источников	Read the names of the source subtitles streams from and write them to the resulting subtitles files
+Уведомлять об успешном сохранении файла субтитров	Notify about the successful saving of the subtitles file
+👂\nНастройки \nраспознавания субтитров \nс помощью ИИ	👂\nSubtitles \nrecognition settings \nusing AI
+📖  Сбросить настройки субтитров к значениям по умолчанию	📖  Reset subtitles settings to default values
+
+ShowSubtitlesForm
+Показывать только первые слова субтитров	Show only the first words of subtitles
+Субтитры:	Subtitles:
+Оригинальные	Original
+1-е переводные	1st translated
+2-е переводные	2nd translated
+3-е переводные	3rd translated
+4-е переводные	4th translated
+5-е переводные	5th translated
+Изменить тайминг:	Change the timing:
+Шаг изменения тайминга (мс):	Timing change step (ms):
+🗌 Вернуть значение шага изменения тайминга по умолчанию	🗌 Restore the default timing change step
+Масштаб	Zoom
+(колесико 🖱️)	(mouse wheel 🖱️)
+Временная шкала	Time scale
+(Ctrl + колесико 🖱️)	(Ctrl + mouse wheel 🖱️)
+
+SubtitlesAppearanceSettings
+Настройки вида субтитров	Subtitles appearance settings
+5-е субтитры	5th subtitles
+Убрать\nпереносы	Remove\nline breaks
+Прозрачность тени (в %):	Shadow opacity (in %):
+Обводка	Outline
+Тень	Shadow
+Прозрачность (в %):	Opacity (in %):
+Шрифт:	Font:
+Размер	Size
+Отступ снизу	Bottom margin
+4-е субтитры	4th subtitles
+3-е субтитры	3rd subtitles
+2-е субтитры	2nd subtitles
+1-е субтитры	1st subtitles
+Переводные:	Translated:
+Оригинальные\nсубтитры	Original\nsubtitles
+Зачеркнутый	Strikethrough
+Курсив	Italic
+Подчеркнутый	Underlined
+Полужирный	Bold
+Убрать переносы строк в итоговых субтитрах	Remove line breaks in the resulting subtitles
+Оригинальные субтитры	Original subtitles
+(по оригинальным субтитрам)	(as in the original subtitles)
+или	or
+Устанавливать одинаковые значения для всех субтитров для:	Set the same values for all subtitles for:
+Одновременно изменять (увеличивать или уменьшать) значения для всех субтитров для:	Change (increase or decrease) the values for all subtitles at once for:
+Прозрачность тени	Shadow opacity
+Прозрачность	Opacity
+Тень	Shadow
+Обводка	Outline
+Отступ снизу	Bottom margin
+Размер	Size
+Изменять отступы субтитров попарно: оригинальные и 1-е переводные вместе, 2-е и 3-е переводные вместе, 4-е и 5-е переводные вместе	Change subtitles margins in pairs: original and 1st translated together, 2nd and 3rd translated together, 4th and 5th translated together
+📖  Сбросить настройки вида субтитров к значениям по умолчанию	📖  Reset subtitles appearance settings to default values
+Переводные субтитры	Translated subtitles
+
+SubtitlesSavedSuccessfullyForm
+Успешно	Success
+
+MainForm
+⚙️\nНастройки программы	⚙️\nProgram settings
+Еще — панель "Не от админа"	More — the "Not as admin" panel
+🗋💬 Создание файлов субтитров, необходимых для просмотра	🗋💬 Creating the subtitles files needed for viewing
+5-й поток переводных субтитров	5th translated subtitles stream
+Сохранить субтитры в файл	Save subtitles to a file
+как 💬.srt	as 💬.srt
+в 📥 — .docx	to 📥 — .docx
+🖴\nСохранить\nкак .docx	🖴\nSave\nas .docx
+Цвет	Color:
+Цвет	Color
+Открыть субтитры	Open subtitles
+Из 📋	From 📋
+файл из 📥	a file from 📥
+📁 \nОткрыть \nиз файла	📁 \nOpen \nfrom a file
+Оригинальные субтитры	Original subtitles
+1-й поток переводных субтитров	1st translated subtitles stream
+2-й поток переводных субтитров	2nd translated subtitles stream
+3-й поток переводных субтитров	3rd translated subtitles stream
+4-й поток переводных субтитров	4th translated subtitles stream
++ Показать 2-й поток переводных субтитров	+ Show the 2nd translated subtitles stream
++ Показать 3-й поток переводных субтитров	+ Show the 3rd translated subtitles stream
+🗃️ Итоговые файлы субтитров	🗃️ Resulting subtitles files
+файл двуязычных субтитров:	bilingual subtitles file:
+файл оригинальных субтитров:	original subtitles file:
+🎞️ Выбрать файл видео	🎞️ Select the video file
+Путь к итоговым файлам субтитров (начальная часть):	Path to the resulting subtitles files (beginning part):
+💾\nСоздать\nсубтитры	💾\nCreate\nsubtitles
+🈔     Открыть субтитры, созданные ранее	🈔     Open subtitles created earlier
+🎨\nИмпорт настроек вида субтитров из файла	🎨\nImport subtitles appearance settings from a file
+ранее сохраненных в Bilingual Subtitler	previously saved in Bilingual Subtitler
+📁 \nОткрыть файл	📁 \nOpen the file
+В 1-й поток переводных субтитров	Into the 1st translated subtitles stream
+Перевести	Translate
+Перевести субтитры в файл	Translate subtitles into a file
+В 2-й поток переводных субтитров	Into the 2nd translated subtitles stream
+В 3-й поток переводных субтитров	Into the 3rd translated subtitles stream
+Переводить пословно	Translate word by word
+Переводить фразы целиком	Translate whole phrases
+Перевести оригинальные субтитры через API Яндекс.Переводчика	Translate the original subtitles through the Yandex Translator API
+Показать субтитры	Show subtitles
+🗄️ Открыть субтитры из папки "Загрузки"	🗄️ Open subtitles from the "Downloads" folder
+Настройки видеоплеера	Video player settings
+📼 Воспроизведение и пауза в плеере	📼 Playing and pausing in the player
+🎥 Воспроизведение видео в программе	🎥 Playing video in the program
+📱Создание файла субтитров для Android	📱Creating a subtitles file for Android
+👂\nСоздать субтитры \nдля видеофайла \nс помощью ИИ	👂\nCreate subtitles \nfor a video file \nusing AI
+📁 Открыть субтитры, созданные ранее	📁 Open subtitles created earlier
+🈔     Открыть субтитры, \nсозданные ранее	🈔     Open subtitles \ncreated earlier
+Импорт настроек субтитров из файла субтитров	Import subtitles settings from a subtitles file
+Выберите файл субтитров для импорта настроек	Select the subtitles file to import the settings from
+Настройки вида субтитров будут импортированы из файла	Subtitles appearance settings will be imported from the file
+Открыть файл субтитров	Open the subtitles file
+Файл субтитров не выбран	The subtitles file is not selected
+Выберите видеофайл	Select the video file
+Файл видео не выбран	The video file is not selected
+Путь к итоговым файлам субтитров	Path to the resulting subtitles files
+Путь к итоговым файлам субтитров не задан	The path to the resulting subtitles files is not set
+Путь к итоговым файлам субтитров должен находиться в папке	The path to the resulting subtitles files must be in a folder
+
+Приоритет процесса
+Низкий	Low
+Ниже среднего	Below normal
+Обычный	Normal
+Выше среднего	Above normal
+Высокий	High
+Реального времени	Real time

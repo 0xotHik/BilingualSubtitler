@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -24,6 +24,7 @@ namespace BilingualSubtitler
         public TrackToExtractFromMKVForm(List<MatroskaTrackInfo> tracks, bool audio = false)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             if (!audio)
                 ArgsRichTextBox.Hide();

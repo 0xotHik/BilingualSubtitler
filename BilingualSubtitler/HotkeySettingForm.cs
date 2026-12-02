@@ -24,6 +24,7 @@ namespace BilingualSubtitler
         public HotkeySettingForm(bool onlyKeyWithoutModifiers = false, bool settingHotkeyForBilingualSubtitler = false)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             m_onlyKeyWithoutModifiers = onlyKeyWithoutModifiers;
             m_settingHotkeyForBilingualSubtitler = settingHotkeyForBilingualSubtitler;

@@ -1,4 +1,4 @@
-﻿using Octokit;
+using Octokit;
 using System;
 using System.Collections.Generic;
 using System.Collections.Specialized;
@@ -33,9 +33,27 @@ namespace BilingualSubtitler
 
         public bool SettingsWasSaved = false;
 
+        // Язык интерфейса, который был при открытии окна настроек.
+        // Нужен, чтобы отменить предпросмотр языка, если настройки не сохранены.
+        private InterfaceLanguage m_interfaceLanguageWhenOpened = InterfaceLanguage.Russian;
+
         public SettingsForm(MainForm mainForm)
         {
             InitializeComponent();
+
+            Loc.ApplyTo(this);
+
+            // Приоритет процесса — значение, которое программа показывает сама, а не подпись из Designer.
+            Loc.MarkTextAsRuntime(currentProcessPriorityTextBox);
+            Loc.MarkTextAsRuntime(targetProcessPriorityTextBox);
+
+            // Язык интерфейса: список выбора и текущее значение.
+            m_interfaceLanguageWhenOpened = Loc.Language;
+
+            interfaceLanguageComboBox.Items.Add(Loc.LanguageDisplayName(InterfaceLanguage.Russian));
+            interfaceLanguageComboBox.Items.Add(Loc.LanguageDisplayName(InterfaceLanguage.English));
+
+            interfaceLanguageComboBox.SelectedIndex = (int)Loc.Language;
 
             m_inititalCheckUpdatesGroupBoxLeft = checkUpdatesGroupBox.Left;
             m_inititalDownloadsDirectoryGroupBox = downloadsDirectoryGroupBox.Left;
@@ -71,19 +89,25 @@ namespace BilingualSubtitler
             foreach (var key in m_processPriorityNamesAndValues.Keys)
                 m_processPriorityValuesAndNames.Add(m_processPriorityNamesAndValues[key], key);
 
-            // Лэйбл текущего приоритета процесса
+            // Лэйбл текущего приоритета процесса и КомбоБокс приоритетов.
+            // В интерфейсе приоритеты показываются на выбранном языке, поэтому сравниваются и
+            // используются по их русским именам.
+            string currentProcessPriorityName;
+
             using (var p = Process.GetCurrentProcess())
             {
-                currentProcessPriorityTextBox.Text = m_processPriorityValuesAndNames[p.PriorityClass];
+                currentProcessPriorityName = m_processPriorityValuesAndNames[p.PriorityClass];
             }
+
+            currentProcessPriorityTextBox.Text = Loc.Translate(currentProcessPriorityName);
 
             // Заполняем КомбоБокс
             int indexForCurrentProcessPriority = 0;
             foreach (var prioprityName in m_processPriorityNamesAndValues.Keys)
             {
-                var index = targetProcessPriorityTextBox.Items.Add(prioprityName);
+                var index = targetProcessPriorityTextBox.Items.Add(Loc.Translate(prioprityName));
 
-                if (prioprityName == currentProcessPriorityTextBox.Text)
+                if (prioprityName == currentProcessPriorityName)
                     indexForCurrentProcessPriority = index;
             }
             targetProcessPriorityTextBox.SelectedIndex = indexForCurrentProcessPriority;
@@ -291,6 +315,22 @@ namespace BilingualSubtitler
 
         }
 
+        /// <summary>
+        /// Смена языка интерфейса из окна настроек.
+        /// Язык применяется сразу ко всем открытым окнам (предпросмотр).
+        /// </summary>
+        private void interfaceLanguageComboBox_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            var selectedLanguage = (InterfaceLanguage)interfaceLanguageComboBox.SelectedIndex;
+
+            if (selectedLanguage == Loc.Language)
+            {
+                return;
+            }
+
+            Loc.SetLanguage(selectedLanguage);
+        }
+
         private void AddKeyToHotkeysDataGridView(string hotkeyString)
         {
             var hotkey = new Hotkey(hotkeyString);
@@ -330,7 +370,7 @@ namespace BilingualSubtitler
             {
                 using (var p = Process.GetCurrentProcess())
                 {
-                    p.PriorityClass = m_processPriorityNamesAndValues[targetProcessPriorityTextBox.Text];
+                    p.PriorityClass = m_processPriorityNamesAndValues[Loc.ToRussianCanonical(targetProcessPriorityTextBox.Text)];
 
                 }
                 processPriorityChangedSuccessfully = true;
@@ -343,7 +383,7 @@ namespace BilingualSubtitler
             }
             //
             if (processPriorityChangedSuccessfully)
-                Properties.Settings.Default.ProcessPriority = m_processPriorityNamesAndValues[targetProcessPriorityTextBox.Text];
+                Properties.Settings.Default.ProcessPriority = m_processPriorityNamesAndValues[Loc.ToRussianCanonical(targetProcessPriorityTextBox.Text)];
 
 
             //Вычищаем символы переноса строки и пробелы из ключа
@@ -486,6 +526,11 @@ namespace BilingualSubtitler
             Properties.Settings.Default.StartVideoInSettedPlayer = startVideoInSettedPlayerCheckBox.Checked;
             Properties.Settings.Default.VideoPlayerPath = videoPlayerPathTextBox.Text;
 
+            // Язык интерфейса: применяем выбранный язык и сохраняем его
+            var selectedInterfaceLanguage = (InterfaceLanguage)interfaceLanguageComboBox.SelectedIndex;
+            Loc.SetLanguage(selectedInterfaceLanguage);
+            Properties.Settings.Default.InterfaceLanguage = Loc.LanguageSettingsValue(selectedInterfaceLanguage);
+
 
             Properties.Settings.Default.Save();
             Properties.SubtitlesAppearanceSettings.Default.Save();
@@ -532,7 +577,11 @@ namespace BilingualSubtitler
 
         private void YandexTranslatorAPIKeyForm_FormClosing(object sender, FormClosingEventArgs e)
         {
-
+            // Если настройки не сохранены, возвращаем язык интерфейса, который был до открытия этого окна.
+            if (!SettingsWasSaved && Loc.Language != m_interfaceLanguageWhenOpened)
+            {
+                Loc.SetLanguage(m_interfaceLanguageWhenOpened);
+            }
         }
 
         private void linkLabelYandexAPIKeysList_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
@@ -576,6 +625,11 @@ namespace BilingualSubtitler
                 //
                 Properties.SubtitlesAppearanceSettingsForAndroid.Default.Reset();
                 Properties.SubtitlesAppearanceSettingsForAndroid.Default.Save();
+
+                // Язык интерфейса тоже сбрасывается к значению по умолчанию (русский)
+                Loc.SetLanguage(InterfaceLanguage.Russian);
+                interfaceLanguageComboBox.SelectedIndex = (int)InterfaceLanguage.Russian;
+                m_interfaceLanguageWhenOpened = Loc.Language;
 
                 SettingsWasSaved = true;
 

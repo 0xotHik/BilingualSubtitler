@@ -18,6 +18,7 @@ namespace BilingualSubtitler
         public AppModeWasChangedToAdvancedForm()
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             button2.Focus();
             button2.Select();

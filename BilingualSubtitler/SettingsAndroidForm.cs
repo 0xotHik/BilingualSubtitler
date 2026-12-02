@@ -37,6 +37,7 @@ namespace BilingualSubtitler
         public SettingsAndroidForm()
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
             DialogResult = DialogResult.Cancel;
             subtitlesAppearanceSettingsControl.ResetSubtitlesAppearanceToDefaultButton.Click += ResetSubtitlesAppearanceToDefaultButton_Click;
 

@@ -1,4 +1,4 @@
-﻿<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="BilingualSubtitler.Properties" GeneratedClassName="Settings">
   <Profiles />
   <Settings>
@@ -131,6 +131,9 @@
     </Setting>
     <Setting Name="ChangeSubtitlesTimingDelta" Type="System.UInt64" Scope="User">
       <Value Profile="(Default)">100</Value>
+    </Setting>
+    <Setting Name="InterfaceLanguage" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Russian</Value>
     </Setting>
   </Settings>
 </SettingsFile>

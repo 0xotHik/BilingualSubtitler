@@ -14,6 +14,7 @@ namespace BilingualSubtitler
         public CreateAiSubtitlesForm()
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
         }
 
 

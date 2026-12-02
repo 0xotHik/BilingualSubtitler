@@ -16,6 +16,7 @@ namespace BilingualSubtitler
         public SubtitlesSavedSuccessfullyForm(string originalFileName, string bilingualSubtitlesSavedFileName = null)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             if (bilingualSubtitlesSavedFileName != null)
             {
@@ -63,6 +64,7 @@ namespace BilingualSubtitler
         public SubtitlesSavedSuccessfullyForm([NotNull] List<string> fileNames)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
 
             fileOrFilesLabel.Text = fileNames.Count == 1 ? "Субтитры были сохранены в файл:"
                 : "Субтитры были сохранены в файлы:";

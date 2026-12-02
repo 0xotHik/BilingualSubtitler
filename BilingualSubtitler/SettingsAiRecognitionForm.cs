@@ -37,6 +37,7 @@ namespace BilingualSubtitler
         public SettingsAiRecognitionForm()
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
             DialogResult = DialogResult.Cancel;
         }
 

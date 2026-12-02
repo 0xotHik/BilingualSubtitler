@@ -19,6 +19,7 @@ namespace BilingualSubtitler
         public HotkeysToAuthorsExtendedDefaultsForm(bool onlyKeyWithoutModifiers = false)
         {
             InitializeComponent();
+            Loc.ApplyTo(this);
             }
 
         
